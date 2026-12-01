@@ -1,0 +1,1179 @@
+﻿
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>Mian M. Bilaina | Informatics Student & Software Developer</title>
+<meta name="description" content="Portofolio Mian M. Bilaina, mahasiswa Informatika Universitas Teknologi Digital Indonesia.">
+
+<link rel="stylesheet" href="./assets/css/animfolio-base.css">
+<link rel="stylesheet" href="./assets/css/animfolio-animations.css">
+<link rel="stylesheet" href="./assets/css/animfolio-nav.css">
+<link rel="stylesheet" href="./assets/css/animfolio-contact.css">
+<link rel="stylesheet" href="./assets/css/animfolio-gallery.css">
+<link rel="stylesheet" href="./assets/css/animfolio-qr.css">
+<link rel="stylesheet" href="./assets/css/format.css">
+
+<style>
+/* =========================================
+   MAIN THEME
+========================================= */
+
+.animfolio-container {
+    --animfolio-accent: #60A5FA !important;
+    --animfolio-accent-hover: #3B82F6 !important;
+    --animfolio-accent-light: rgba(96,165,250,.1) !important;
+    --animfolio-secondary: #1D9E75 !important;
+
+    --animfolio-bg: #081426;
+    --animfolio-bg-secondary: #0D1B2F;
+    --animfolio-bg-tertiary: #142640;
+
+    --animfolio-text: #e5e5e5;
+    --animfolio-text-secondary: #a0a0a0;
+    --animfolio-text-muted: #8a8a8a;
+
+    --animfolio-border: rgba(255,255,255,.1);
+    --animfolio-surface: #10213A;
+    --animfolio-surface-hover: #18304F;
+
+    --animfolio-font-heading: 'Inter', sans-serif;
+    --animfolio-font-body: 'Inter', sans-serif;
+
+    --animfolio-container-width: 1200px;
+    --animfolio-section-spacing: 100px;
+    --animfolio-radius: 12px;
+    --animfolio-radius-lg: 16px;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 85px;
+}
+
+body {
+    margin: 0;
+    background: #081426;
+    color: #e5e5e5;
+}
+
+.animfolio-container {
+    overflow-x: clip;
+}
+
+/* =========================================
+   HOME - FOTO DI SAMPING KANAN
+========================================= */
+
+.animfolio-hero__content {
+    display: grid !important;
+    grid-template-columns: minmax(0, 1.2fr) minmax(250px, .8fr);
+    grid-template-areas:
+        "name photo"
+        "title photo"
+        "subtitle photo"
+        "cta photo"
+        "social photo";
+    align-items: center;
+    text-align: left !important;
+    gap: 15px 45px;
+    max-width: 1050px;
+    margin: 0 auto;
+}
+
+.animfolio-profile-photo {
+    grid-area: photo;
+    grid-row: 1 / 6;
+    width: 100%;
+    max-width: 340px;
+    height: 420px;
+    object-fit: cover;
+    object-position: center top;
+    border-radius: 24px;
+    display: block;
+    margin: 0 auto;
+    border: 3px solid #60A5FA;
+    box-shadow: 0 15px 45px rgba(96,165,250,.2);
+}
+
+.animfolio-hero__name {
+    grid-area: name;
+    margin-bottom: 0;
+}
+
+.animfolio-hero__title {
+    grid-area: title;
+    margin-bottom: 0;
+}
+
+.animfolio-hero__subtitle {
+    grid-area: subtitle;
+    line-height: 1.8;
+}
+
+.animfolio-hero__cta {
+    grid-area: cta;
+    display: flex;
+    justify-content: flex-start;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.animfolio-hero__social {
+    grid-area: social;
+    justify-content: flex-start;
+}
+
+/* =========================================
+   PROJECT & ACHIEVEMENT CARDS
+========================================= */
+
+.animfolio-extra-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 24px;
+    margin-top: 30px;
+}
+
+.animfolio-extra-card {
+    overflow: hidden;
+    border: 1px solid var(--animfolio-border);
+    border-radius: 16px;
+    background: var(--animfolio-surface);
+    transition: transform .3s ease, background .3s ease,
+                box-shadow .3s ease;
+}
+
+.animfolio-extra-card:hover {
+    transform: translateY(-6px);
+    background: var(--animfolio-surface-hover);
+    box-shadow: 0 12px 30px rgba(0,0,0,.2);
+}
+
+.animfolio-extra-card img {
+    display: block;
+    width: 100%;
+    height: 240px;
+    object-fit: contain;
+    background: #f5f5f5;
+    cursor: zoom-in;
+}
+
+.animfolio-extra-card__body {
+    padding: 22px;
+}
+
+.animfolio-extra-card__body h3 {
+    margin-top: 0;
+    color: #f1f5f9;
+}
+
+.animfolio-extra-card__body p {
+    color: var(--animfolio-text-secondary);
+    line-height: 1.7;
+}
+
+.animfolio-extra-card__body a {
+    color: var(--animfolio-accent);
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.animfolio-extra-card__body a:hover {
+    text-decoration: underline;
+}
+
+/* =========================================
+   CONTACT SECTION - NEW DESIGN
+========================================= */
+
+.mian-contact-section {
+    max-width: 950px;
+    margin: 0 auto;
+}
+
+.mian-contact-intro {
+    max-width: 650px;
+    margin: 0 auto 40px;
+    text-align: center;
+}
+
+.mian-contact-intro h3 {
+    color: #f8fafc;
+    font-size: clamp(22px, 4vw, 30px);
+    margin-bottom: 12px;
+}
+
+.mian-contact-intro p {
+    color: #a0aec0;
+    line-height: 1.8;
+    font-size: 15px;
+}
+
+.mian-contact-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+}
+
+.mian-contact-card {
+    position: relative;
+    display: flex;
+    align-items: flex-start;
+    gap: 17px;
+    min-width: 0;
+    padding: 25px;
+    border-radius: 17px;
+    border: 1px solid rgba(148,163,184,.17);
+    background: linear-gradient(145deg, #10213A, #0D1B2F);
+    text-decoration: none;
+    color: #e5e5e5;
+    transition: .3s ease;
+    overflow: hidden;
+}
+
+.mian-contact-card:hover {
+    transform: translateY(-6px);
+    border-color: rgba(96,165,250,.65);
+    background: linear-gradient(145deg, #18304F, #10213A);
+    box-shadow: 0 12px 30px rgba(0,0,0,.2);
+}
+
+.mian-contact-icon {
+    flex-shrink: 0;
+    width: 50px;
+    height: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 14px;
+    background: rgba(96,165,250,.13);
+    color: #60A5FA;
+    font-size: 24px;
+}
+
+.mian-contact-info {
+    min-width: 0;
+}
+
+.mian-contact-info h3 {
+    margin: 2px 0 8px;
+    color: #f8fafc;
+    font-size: 17px;
+}
+
+.mian-contact-info p {
+    margin: 0;
+    color: #a0aec0;
+    font-size: 14px;
+    line-height: 1.6;
+    overflow-wrap: anywhere;
+}
+
+.mian-contact-action {
+    display: inline-block;
+    margin-top: 12px;
+    color: #60A5FA;
+    font-size: 13px;
+    font-weight: 700;
+}
+
+.mian-contact-note {
+    margin-top: 30px;
+    padding: 22px;
+    text-align: center;
+    border-radius: 15px;
+    border: 1px solid rgba(96,165,250,.2);
+    background: rgba(96,165,250,.07);
+}
+
+.mian-contact-note p {
+    margin: 0;
+    color: #cbd5e1;
+    line-height: 1.7;
+}
+
+/* =========================================
+   WHATSAPP BUTTON
+========================================= */
+
+.animfolio-whatsapp {
+    display: inline-block;
+    padding: 13px 22px;
+    background: #168B55;
+    color: white !important;
+    border-radius: 10px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: .3s;
+}
+
+.animfolio-whatsapp:hover {
+    background: #116D42;
+    transform: translateY(-2px);
+}
+
+/* =========================================
+   SCROLL REVEAL ANIMATION
+========================================= */
+
+.mian-reveal {
+    opacity: 1;
+    transform: none;
+}
+
+.mian-motion-ready .mian-reveal {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: opacity .8s ease, transform .8s ease;
+}
+
+.mian-motion-ready .mian-reveal.mian-visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.mian-motion-ready .mian-reveal-left {
+    transform: translateX(-35px);
+}
+
+.mian-motion-ready .mian-reveal-right {
+    transform: translateX(35px);
+}
+
+.mian-motion-ready .mian-reveal-zoom {
+    transform: scale(.94);
+}
+
+.mian-motion-ready .mian-reveal-left.mian-visible,
+.mian-motion-ready .mian-reveal-right.mian-visible {
+    transform: translateX(0);
+}
+
+.mian-motion-ready .mian-reveal-zoom.mian-visible {
+    transform: scale(1);
+}
+
+/* =========================================
+   RESPONSIVE TABLET
+========================================= */
+
+@media (max-width: 992px) {
+    .animfolio-inner {
+        width: 90%;
+        max-width: 100%;
+    }
+
+    .animfolio-extra-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .animfolio-hero__content {
+        grid-template-columns: minmax(0, 1.1fr) minmax(220px, .9fr);
+        gap: 15px 25px;
+    }
+
+    .animfolio-profile-photo {
+        max-width: 290px;
+        height: 370px;
+    }
+}
+
+/* =========================================
+   RESPONSIVE MOBILE
+========================================= */
+
+@media (max-width: 768px) {
+    html {
+        scroll-padding-top: 70px;
+    }
+
+    .animfolio-inner {
+        width: 92%;
+        max-width: 100%;
+    }
+
+    .animfolio-hero__content {
+        display: flex !important;
+        flex-direction: column;
+        align-items: center;
+        text-align: center !important;
+        gap: 15px;
+    }
+
+    .animfolio-profile-photo {
+        width: 220px;
+        max-width: 75%;
+        height: 270px;
+        margin: 0 auto 15px;
+        border-radius: 22px;
+        object-position: center top;
+    }
+
+    .animfolio-hero__name,
+    .animfolio-hero__title,
+    .animfolio-hero__subtitle,
+    .animfolio-hero__cta,
+    .animfolio-hero__social {
+        width: 100%;
+        text-align: center;
+    }
+
+    .animfolio-hero__cta {
+        justify-content: center;
+    }
+
+    .animfolio-hero__social {
+        justify-content: center;
+    }
+
+    .animfolio-extra-grid {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 20px;
+    }
+
+    .animfolio-extra-card img {
+        height: 220px;
+    }
+
+    .mian-contact-grid {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 15px;
+    }
+
+    .mian-contact-card {
+        padding: 20px;
+    }
+
+    .animfolio-section {
+        padding-top: 65px;
+        padding-bottom: 65px;
+    }
+
+    .animfolio-hero__name {
+        font-size: clamp(28px, 8vw, 42px);
+    }
+
+    .animfolio-hero__subtitle {
+        line-height: 1.8;
+    }
+
+    .animfolio-hero__cta {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 12px;
+    }
+
+    .animfolio-hero__cta a {
+        max-width: 100%;
+    }
+
+    .animfolio-grid--2 {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .animfolio-timeline__content {
+        max-width: 100%;
+    }
+}
+
+/* =========================================
+   SMALL MOBILE
+========================================= */
+
+@media (max-width: 480px) {
+    .animfolio-inner {
+        width: 94%;
+    }
+
+    .animfolio-profile-photo {
+        width: 190px;
+        max-width: 75%;
+        height: 235px;
+    }
+
+    .animfolio-extra-card__body {
+        padding: 18px;
+    }
+
+    .mian-contact-card {
+        gap: 13px;
+        padding: 17px;
+    }
+
+    .mian-contact-icon {
+        width: 43px;
+        height: 43px;
+        font-size: 21px;
+    }
+
+    .mian-contact-info h3 {
+        font-size: 16px;
+    }
+
+    .mian-contact-info p {
+        font-size: 13px;
+    }
+
+    .animfolio-hero__cta {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .animfolio-hero__cta a {
+        width: 100%;
+        text-align: center;
+    }
+}
+
+/* =========================================
+   ACCESSIBILITY
+========================================= */
+
+@media (prefers-reduced-motion: reduce) {
+    html {
+        scroll-behavior: auto;
+    }
+
+    *,
+    *::before,
+    *::after {
+        animation-duration: .01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: .01ms !important;
+    }
+
+    .mian-motion-ready .mian-reveal {
+        opacity: 1;
+        transform: none;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<script>
+window.ANIMFOLIO_CONTACT_EMAIL = "mian.bilaina05@gmail.com";
+</script>
+
+<div class="animfolio-container animfolio-container--dark animfolio-container--format-01 animfolio-container--one-page"
+data-animfolio-scheme="dark"
+data-animfolio-format="format-01-developer"
+data-animfolio-intensity="medium">
+
+<!-- =====================================
+     NAVIGATION
+===================================== -->
+
+<nav class="animfolio-nav animfolio-nav--horizontal animfolio-nav--sticky">
+
+    <a href="#hero" class="animfolio-nav__logo">
+        Mian M. Bilaina
+    </a>
+
+    <button class="animfolio-nav__toggle"
+        aria-expanded="false"
+        aria-controls="animfolio-nav-menu"
+        aria-label="Toggle navigation">
+        <span class="animfolio-nav__toggle-bar"></span>
+        <span class="animfolio-nav__toggle-bar"></span>
+        <span class="animfolio-nav__toggle-bar"></span>
+    </button>
+
+    <ul class="animfolio-nav__list" id="animfolio-nav-menu">
+        <li class="animfolio-nav__item"><a href="#hero" class="animfolio-nav__link">Home</a></li>
+        <li class="animfolio-nav__item"><a href="#about" class="animfolio-nav__link">About</a></li>
+        <li class="animfolio-nav__item"><a href="#experience" class="animfolio-nav__link">Experience</a></li>
+        <li class="animfolio-nav__item"><a href="#skills" class="animfolio-nav__link">Skills</a></li>
+        <li class="animfolio-nav__item"><a href="#projects" class="animfolio-nav__link">Projects</a></li>
+        <li class="animfolio-nav__item"><a href="#achievements" class="animfolio-nav__link">Achievements</a></li>
+        <li class="animfolio-nav__item"><a href="#contact" class="animfolio-nav__link">Contact</a></li>
+    </ul>
+
+    <button class="animfolio-theme-toggle" aria-label="Toggle dark mode">
+        <span class="animfolio-theme-toggle__icon animfolio-theme-toggle__icon--sun">☀</span>
+        <span class="animfolio-theme-toggle__icon animfolio-theme-toggle__icon--moon">☾</span>
+    </button>
+</nav>
+
+<!-- =====================================
+     HOME
+===================================== -->
+
+<section id="hero" class="animfolio-section animfolio-section--hero animfolio-section--align-center">
+<div class="animfolio-inner">
+<div class="animfolio-hero">
+<div class="animfolio-hero__content">
+
+    <img src="./assets/images/foto-mian.jpg"
+         alt="Foto profil Mian M. Bilaina"
+         class="animfolio-profile-photo">
+
+    <h1 class="animfolio-hero__name">
+        Mian M. Bilaina
+    </h1>
+
+    <h2 class="animfolio-hero__title">
+        Informatics Student
+    </h2>
+
+    <div class="animfolio-hero__subtitle">
+        Informatics Student at UTDI.
+        Aspiring Software Developer.
+        Interested in Web and Backend Development.
+    </div>
+
+    <div class="animfolio-hero__cta">
+        <a href="#projects" class="animfolio-button animfolio-button--primary">
+            View My Work
+        </a>
+
+        <a href="#contact" class="animfolio-button animfolio-button--secondary">
+            Get In Touch
+        </a>
+    </div>
+
+    <div class="animfolio-hero__social animfolio-social-icons">
+        <a href="https://github.com/mianbilaina13"
+           target="_blank" rel="noopener noreferrer">
+            GitHub
+        </a>
+
+        <a href="mailto:mian.bilaina05@gmail.com">
+            Email
+        </a>
+    </div>
+
+</div>
+</div>
+</div>
+</section>
+
+<!-- =====================================
+     ABOUT
+===================================== -->
+
+<section id="about" class="animfolio-section animfolio-section--about animfolio-section--align-center">
+<div class="animfolio-inner mian-reveal">
+
+    <div class="animfolio-section__header">
+        <h2 class="animfolio-section__title">About Me</h2>
+    </div>
+
+    <div class="animfolio-about">
+        <div class="animfolio-about__bio">
+            Saya mahasiswa Informatika di Universitas Teknologi Digital Indonesia (UTDI), Yogyakarta.
+
+            Saya tertarik pada pengembangan perangkat lunak, pengembangan aplikasi web,
+            pemrograman backend, dan pengelolaan basis data.
+
+            Saya senang mempelajari teknologi baru serta membangun solusi digital
+            melalui proyek perkuliahan dan praktik mandiri.
+        </div>
+
+        <div class="animfolio-about__fun-facts">
+            <div class="animfolio-about__fun-fact">
+                Informatika — Universitas Teknologi Digital Indonesia
+            </div>
+
+            <div class="animfolio-about__fun-fact">
+                Fokus: Software Development dan Web Application
+            </div>
+
+            <div class="animfolio-about__fun-fact">
+                Aktif mengembangkan kemampuan melalui proyek perkuliahan
+            </div>
+        </div>
+    </div>
+
+</div>
+</section>
+
+<!-- =====================================
+     EXPERIENCE
+===================================== -->
+
+<section id="experience" class="animfolio-section animfolio-section--experience animfolio-section--align-center">
+<div class="animfolio-inner mian-reveal">
+
+    <div class="animfolio-section__header">
+        <h2 class="animfolio-section__title">Organization Experience</h2>
+    </div>
+
+    <div class="animfolio-timeline">
+
+        <div class="animfolio-timeline__item">
+            <div class="animfolio-timeline__dot"></div>
+
+            <div class="animfolio-timeline__content animfolio-card animfolio-card--bordered">
+
+                <div class="animfolio-timeline__role">Secretary</div>
+
+                <div class="animfolio-timeline__company">
+                    HIMAFORKA — Himpunan Mahasiswa Informatika UTDI
+                </div>
+
+                <div class="animfolio-timeline__date">
+                    2025 — 2026 · Yogyakarta
+                </div>
+
+                <div class="animfolio-timeline__description">
+                    Menjalankan tugas kesekretariatan organisasi,
+                    membantu administrasi kegiatan, mengelola dokumen
+                    dan surat-menyurat, serta mendukung koordinasi kegiatan himpunan.
+                </div>
+
+                <div class="animfolio-card__tags">
+                    <span class="animfolio-card__tag">Administration</span>
+                    <span class="animfolio-card__tag">Documentation</span>
+                    <span class="animfolio-card__tag">Teamwork</span>
+                    <span class="animfolio-card__tag">Communication</span>
+                </div>
+
+            </div>
+        </div>
+
+        <div class="animfolio-timeline__item">
+            <div class="animfolio-timeline__dot"></div>
+
+            <div class="animfolio-timeline__content animfolio-card animfolio-card--bordered">
+
+                <div class="animfolio-timeline__role">
+                    Participant — Pelatihan Kader HIMAFORKA XXI
+                </div>
+
+                <div class="animfolio-timeline__company">
+                    HIMAFORKA UTDI
+                </div>
+
+                <div class="animfolio-timeline__description">
+                    Mengikuti kegiatan pelatihan kader sebagai bagian
+                    dari proses pengembangan diri dan pengenalan organisasi kemahasiswaan.
+                </div>
+
+            </div>
+        </div>
+
+    </div>
+</div>
+</section>
+
+<!-- =====================================
+     SKILLS
+===================================== -->
+
+<section id="skills" class="animfolio-section animfolio-section--skills animfolio-section--align-center">
+<div class="animfolio-inner mian-reveal">
+
+    <div class="animfolio-section__header">
+        <h2 class="animfolio-section__title">Technical Skills</h2>
+    </div>
+
+    <div class="animfolio-grid animfolio-grid--2">
+
+        <div class="animfolio-card animfolio-card--bordered">
+            <h3 class="animfolio-skills__category-title">Programming & Web</h3>
+            <div class="animfolio-card__tags">
+                <span class="animfolio-card__tag">HTML</span>
+                <span class="animfolio-card__tag">CSS</span>
+                <span class="animfolio-card__tag">JavaScript</span>
+                <span class="animfolio-card__tag">PHP</span>
+                <span class="animfolio-card__tag">Laravel</span>
+                <span class="animfolio-card__tag">Python</span>
+            </div>
+        </div>
+
+        <div class="animfolio-card animfolio-card--bordered">
+            <h3 class="animfolio-skills__category-title">Database & Backend</h3>
+            <div class="animfolio-card__tags">
+                <span class="animfolio-card__tag">MySQL</span>
+                <span class="animfolio-card__tag">CRUD</span>
+                <span class="animfolio-card__tag">REST API</span>
+                <span class="animfolio-card__tag">API Gateway</span>
+                <span class="animfolio-card__tag">AWS Lambda</span>
+            </div>
+        </div>
+
+        <div class="animfolio-card animfolio-card--bordered">
+            <h3 class="animfolio-skills__category-title">Tools & Platforms</h3>
+            <div class="animfolio-card__tags">
+                <span class="animfolio-card__tag">VS Code</span>
+                <span class="animfolio-card__tag">XAMPP</span>
+                <span class="animfolio-card__tag">Git</span>
+                <span class="animfolio-card__tag">GitHub</span>
+                <span class="animfolio-card__tag">Wokwi</span>
+            </div>
+        </div>
+
+        <div class="animfolio-card animfolio-card--bordered">
+            <h3 class="animfolio-skills__category-title">Other Learning Areas</h3>
+            <div class="animfolio-card__tags">
+                <span class="animfolio-card__tag">Cloud Computing</span>
+                <span class="animfolio-card__tag">Docker</span>
+                <span class="animfolio-card__tag">Embedded Systems</span>
+                <span class="animfolio-card__tag">Database Management</span>
+            </div>
+        </div>
+
+    </div>
+</div>
+</section>
+
+<!-- =====================================
+     PROJECTS
+===================================== -->
+
+<section id="projects" class="animfolio-section animfolio-section--projects animfolio-section--align-center">
+<div class="animfolio-inner mian-reveal">
+
+    <div class="animfolio-section__header">
+        <h2 class="animfolio-section__title">Academic Projects</h2>
+    </div>
+
+    <div class="animfolio-extra-grid">
+
+        <!-- GOFOOD -->
+        <article class="animfolio-extra-card mian-reveal-zoom">
+            <a href="./assets/images/redesain.png" target="_blank" rel="noopener noreferrer">
+                <img src="./assets/images/redesain.png"
+                     alt="Redesain Aplikasi GoFood">
+            </a>
+
+            <div class="animfolio-extra-card__body">
+                <h3>Redesain Aplikasi GoFood</h3>
+                <p>
+                    Proyek redesain antarmuka GoFood untuk mata kuliah
+                    Interaksi Manusia dan Komputer menggunakan Figma.
+                    Prototype hasil redesain tersedia melalui link Figma.
+                </p>
+
+                <div class="animfolio-card__tags">
+                    <span class="animfolio-card__tag">Figma</span>
+                    <span class="animfolio-card__tag">UI Design</span>
+                    <span class="animfolio-card__tag">IMK</span>
+                </div>
+
+                <a href="https://www.figma.com/proto/Lq8XnEAuxArylbtN3y3cn7/PROTOTYPE-GO-FOOD?node-id=68-138&p=f&t=zGRXzPx5JL7uaeV8-0&scaling=scale-down&content-scaling=fixed&page-id=26%3A13&starting-point-node-id=68%3A138&show-proto-sidebar=1"
+                   target="_blank" rel="noopener noreferrer">
+                    Buka Prototype Figma ↗
+                </a>
+            </div>
+        </article>
+
+        <!-- ESP32 -->
+        <article class="animfolio-extra-card mian-reveal-zoom">
+            <a href="./assets/images/wokwi.jpeg" target="_blank" rel="noopener noreferrer">
+                <img src="./assets/images/wokwi.jpeg"
+                     alt="Sistem Pemungutan Suara Digital ESP32">
+            </a>
+
+            <div class="animfolio-extra-card__body">
+                <h3>Sistem Pemungutan Suara Digital Berbasis ESP32</h3>
+                <p>
+                    Simulasi prototipe pemungutan suara digital
+                    menggunakan ESP32, push button, dan OLED
+                    melalui platform Wokwi.
+                </p>
+
+                <div class="animfolio-card__tags">
+                    <span class="animfolio-card__tag">ESP32</span>
+                    <span class="animfolio-card__tag">Wokwi</span>
+                    <span class="animfolio-card__tag">OLED</span>
+                    <span class="animfolio-card__tag">Embedded System</span>
+                </div>
+
+                <a href="https://wokwi.com/projects/480913953241876481"
+                   target="_blank" rel="noopener noreferrer">
+                    Buka Proyek Wokwi ↗
+                </a>
+            </div>
+        </article>
+
+    </div>
+</div>
+</section>
+
+<!-- =====================================
+     ACHIEVEMENTS
+===================================== -->
+
+<section id="achievements" class="animfolio-section animfolio-section--achievements animfolio-section--align-center">
+<div class="animfolio-inner mian-reveal">
+
+    <div class="animfolio-section__header">
+        <h2 class="animfolio-section__title">Activities & Achievements</h2>
+    </div>
+
+    <div class="animfolio-extra-grid">
+
+        <!-- CERTIFICATE 1 -->
+        <article class="animfolio-extra-card mian-reveal-zoom">
+            <a href="./assets/images/panitia-kulum.png"
+               target="_blank" rel="noopener noreferrer">
+                <img src="./assets/images/panitia-kulum.png"
+                     alt="Sertifikat Panitia Kuliah Umum HIMAFORKA XII">
+            </a>
+
+            <div class="animfolio-extra-card__body">
+                <h3>Panitia Kuliah Umum HIMAFORKA XII</h3>
+                <p>
+                    Panitia kegiatan Kuliah Umum bertema
+                    IOT: Challenge, Careers, and Modern Impact.
+                    Diselenggarakan pada 20 Desember 2024.
+                </p>
+                <a href="./assets/images/panitia-kulum.png"
+                   target="_blank" rel="noopener noreferrer">
+                    Lihat Sertifikat ↗
+                </a>
+            </div>
+        </article>
+
+        <!-- CERTIFICATE 2 -->
+        <article class="animfolio-extra-card mian-reveal-zoom">
+            <a href="./assets/images/panitia-LK.jpeg"
+               target="_blank" rel="noopener noreferrer">
+                <img src="./assets/images/panitia-LK.jpeg"
+                     alt="Sertifikat Panitia Latihan Kader HIMAFORKA XXI">
+            </a>
+
+            <div class="animfolio-extra-card__body">
+                <h3>Panitia Latihan Kader HIMAFORKA XXI</h3>
+                <p>
+                    Penghargaan sebagai panitia kegiatan
+                    Latihan Kader HIMAFORKA XXI.
+                </p>
+                <a href="./assets/images/panitia-LK.jpeg"
+                   target="_blank" rel="noopener noreferrer">
+                    Lihat Sertifikat ↗
+                </a>
+            </div>
+        </article>
+
+        <!-- ORGANIZATION -->
+        <article class="animfolio-extra-card mian-reveal-zoom">
+            <div class="animfolio-extra-card__body">
+                <h3>Secretary HIMAFORKA</h3>
+                <p>
+                    Pengalaman organisasi sebagai Sekretaris
+                    Himpunan Mahasiswa Informatika UTDI
+                    periode 2025–2026.
+                </p>
+            </div>
+        </article>
+
+    </div>
+</div>
+</section>
+
+<!-- =====================================
+     CONTACT ME
+===================================== -->
+
+<section id="contact" class="animfolio-section animfolio-section--contact animfolio-section--align-center">
+<div class="animfolio-inner mian-reveal">
+
+    <div class="animfolio-section__header">
+        <h2 class="animfolio-section__title">Contact Me</h2>
+    </div>
+
+    <div class="mian-contact-section">
+
+        <div class="mian-contact-intro">
+            <h3>Let's Connect Together!</h3>
+
+            <p>
+                Saya terbuka untuk kesempatan magang,
+                kolaborasi proyek, dan diskusi seputar
+                teknologi serta pengembangan perangkat lunak.
+                Jangan ragu untuk menghubungi saya melalui kontak berikut.
+            </p>
+        </div>
+
+        <div class="mian-contact-grid">
+
+            <!-- EMAIL -->
+            <a class="mian-contact-card"
+               href="mailto:mian.bilaina05@gmail.com">
+
+                <div class="mian-contact-icon">✉</div>
+
+                <div class="mian-contact-info">
+                    <h3>Email</h3>
+                    <p>mian.bilaina05@gmail.com</p>
+                    <span class="mian-contact-action">Kirim Email ↗</span>
+                </div>
+            </a>
+
+            <!-- WHATSAPP -->
+            <a class="mian-contact-card"
+               href="https://wa.me/6281244746648"
+               target="_blank"
+               rel="noopener noreferrer">
+
+                <div class="mian-contact-icon">☏</div>
+
+                <div class="mian-contact-info">
+                    <h3>WhatsApp</h3>
+                    <p>Hubungi saya secara langsung melalui WhatsApp.</p>
+                    <span class="mian-contact-action">Chat WhatsApp ↗</span>
+                </div>
+            </a>
+
+            <!-- GITHUB -->
+            <a class="mian-contact-card"
+               href="https://github.com/mianbilaina13"
+               target="_blank"
+               rel="noopener noreferrer">
+
+                <div class="mian-contact-icon">⌘</div>
+
+                <div class="mian-contact-info">
+                    <h3>GitHub</h3>
+                    <p>github.com/mianbilaina13</p>
+                    <span class="mian-contact-action">Lihat GitHub ↗</span>
+                </div>
+            </a>
+
+            <!-- LOCATION -->
+            <div class="mian-contact-card">
+
+                <div class="mian-contact-icon">⌖</div>
+
+                <div class="mian-contact-info">
+                    <h3>Location & University</h3>
+                    <p>
+                        Yogyakarta, Indonesia<br>
+                        Universitas Teknologi Digital Indonesia
+                    </p>
+                    <span class="mian-contact-action">UTDI · Yogyakarta</span>
+                </div>
+            </div>
+
+        </div>
+
+        <div class="mian-contact-note">
+            <p>
+                <strong>Have a project or opportunity?</strong><br>
+                Feel free to reach out. I'm always excited to learn,
+                collaborate, and build something meaningful.
+            </p>
+        </div>
+
+    </div>
+</div>
+</section>
+
+<!-- =====================================
+     FOOTER
+===================================== -->
+
+<button class="animfolio-back-to-top" aria-label="Back to top">
+    ↑
+</button>
+
+<div class="animfolio-progress">
+    <div class="animfolio-progress__bar"></div>
+</div>
+
+<div class="animfolio-footer-social animfolio-social-icons">
+    <a href="https://github.com/mianbilaina13"
+       target="_blank" rel="noopener noreferrer">
+        GitHub
+    </a>
+
+    <a href="mailto:mian.bilaina05@gmail.com">
+        Email
+    </a>
+</div>
+
+</div>
+
+<!-- =====================================
+     ANIMFOLIO SETTINGS
+===================================== -->
+
+<script>
+var animfolioSettings = {
+    "animationIntensity": "medium",
+    "respectReducedMotion": "1",
+    "colorScheme": "dark",
+    "smoothScroll": "1",
+    "scrollBehavior": "smooth",
+    "customCursor": "",
+    "backToTop": "1",
+    "progressBar": "1",
+    "darkModeToggle": "1",
+    "debugMode": ""
+};
+</script>
+
+<!-- =====================================
+     EXISTING JAVASCRIPT FILES
+===================================== -->
+
+<script src="./assets/js/wp-shim.js"></script>
+<script src="./assets/js/animfolio-engine.js"></script>
+<script src="./assets/js/modules/scroll-trigger.js"></script>
+<script src="./assets/js/modules/typed-text.js"></script>
+<script src="./assets/js/modules/counter.js"></script>
+<script src="./assets/js/modules/timeline-draw.js"></script>
+<script src="./assets/js/modules/stagger.js"></script>
+<script src="./assets/js/modules/parallax.js"></script>
+<script src="./assets/js/modules/progress-bar.js"></script>
+<script src="./assets/js/modules/smooth-scroll.js"></script>
+<script src="./assets/js/modules/theme-toggle.js"></script>
+<script src="./assets/js/animfolio-lightbox.js"></script>
+<script src="./assets/js/animfolio-casestudy.js"></script>
+<script src="./assets/js/format.js"></script>
+
+<!-- =====================================
+     MIAN CUSTOM SCROLL REVEAL
+===================================== -->
+
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+
+    const revealElements = document.querySelectorAll(".mian-reveal");
+
+    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+        return;
+    }
+
+    if (!("IntersectionObserver" in window)) {
+        return;
+    }
+
+    document.documentElement.classList.add("mian-motion-ready");
+
+    const revealObserver = new IntersectionObserver(
+        function (entries, observer) {
+
+            entries.forEach(function (entry) {
+
+                if (entry.isIntersecting) {
+                    entry.target.classList.add("mian-visible");
+                    observer.unobserve(entry.target);
+                }
+
+            });
+
+        },
+        {
+            threshold: 0.12,
+            rootMargin: "0px 0px -35px 0px"
+        }
+    );
+
+    revealElements.forEach(function (element) {
+        revealObserver.observe(element);
+    });
+
+});
+</script>
+
+</body>
+</html>
